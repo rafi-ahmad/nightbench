@@ -1,0 +1,33 @@
+Nightbench — React IDE Layout Component
+Standard License
+
+Copyright (c) [YEAR] [YOUR NAME / BUSINESS NAME]
+
+This is a template license for a digital product sold on marketplaces such as
+Gumroad or Lemon Squeezy. Edit the terms below before publishing.
+
+STANDARD LICENSE (single project)
+Grants the purchaser a non-exclusive, non-transferable license to use, modify,
+and incorporate this source code into ONE (1) end product, which may be
+commercial. The purchaser may not resell, redistribute, or sublicense the
+source code itself, in original or modified form, as a standalone product
+(e.g. reselling it as a competing boilerplate/template).
+
+EXTENDED LICENSE (multiple projects) — optional upsell tier
+Grants the same rights as the Standard License but for use across multiple
+end products, including client projects, without repurchasing.
+
+WHAT'S NOT ALLOWED (either tier)
+- Reselling or redistributing the source code as-is or modified, as a
+  competing product, template, or boilerplate.
+- Claiming authorship of the original template/component design.
+
+NO WARRANTY
+The software is provided "as is", without warranty of any kind, express or
+implied. In no event shall the author be liable for any claim, damages, or
+other liability arising from use of the software.
+
+---
+Replace [YEAR] and [YOUR NAME / BUSINESS NAME] above, and adjust terms to
+match your marketplace's licensing policy (Gumroad and Lemon Squeezy both
+have their own recommended license language) before publishing.
